@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "opencode-orchestrator": {
+      "command": "python3",
+      "args": [
+        "/home/enis/Desktop/claude_opencode_multiagent/server.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}
+

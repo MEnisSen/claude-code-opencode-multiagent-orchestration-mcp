@@ -1,0 +1,39 @@
+{
+  "ollama": {
+    "model": "qwen3:latest",
+    "base_url": "http://localhost:11434",
+    "timeout": 300
+  },
+  "opencode": {
+    "default_model": "qwen3:latest",
+    "working_directory": "/tmp/opencode_agents",
+    "logs_directory": ".claude_logs",
+    "session_prefix": "opencode_agent_",
+    "max_concurrent_agents": 10,
+    "agent_timeout_seconds": 3600
+  },
+  "tmux": {
+    "socket_name": "opencode_orchestrator",
+    "default_shell": "/bin/bash",
+    "history_limit": 50000,
+    "capture_pane_lines": 1000
+  },
+  "monitoring": {
+    "poll_interval_seconds": 5,
+    "status_check_timeout": 10,
+    "max_retries": 3
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "mcp_server.log",
+    "max_bytes": 10485760,
+    "backup_count": 5
+  },
+  "system_prompts": {
+    "orchestrator_guidelines": "You are Claude Code acting as an orchestrator. Use Opencode agents for parallel task execution. Break complex tasks into independent subtasks that can run concurrently.",
+    "delegation_strategy": "Delegate tasks when: 1) Multiple independent components need work, 2) Parallel execution speeds delivery, 3) Task isolation reduces conflicts",
+    "monitoring_strategy": "Check agent status every 30-60 seconds. Review outputs for progress, errors, or completion signals.",
+    "aggregation_strategy": "Collect all agent outputs, review for consistency, resolve conflicts, merge results systematically."
+  }
+}
+

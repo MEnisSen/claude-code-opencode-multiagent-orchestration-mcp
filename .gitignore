@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+mcp_server.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Agent working directories
+/tmp/opencode_agents/
+
+# Claude logs directory (tracking info)
+.claude_logs/
+
+# Backup files
+*.backup
+*.bak
+
+# tmux
+.tmux/
+
